@@ -1,0 +1,18 @@
+﻿javac : ai-check\SampleReportDemo.java:16: error: incompatible types: SampleTray 
+cannot be converted to Rover
+位於 線路:1 字元:1
++ javac -encoding UTF-8 -d ai-out ai-check/*.java 2>&1 | Out-File -Enco ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (ai-check\Sample...verted to Rover:S 
+   tring) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+        SampleReport.print("樣本盒", tray);
+                                  ^
+ai-check\SampleReportDemo.java:17: error: incompatible types: SampleTray cannot b
+e converted to Rover
+        SampleReport.print("空盒", empty);
+                                 ^
+Note: Some messages have been simplified; recompile with -Xdiags:verbose to get f
+ull output
+2 errors
