@@ -1,0 +1,16 @@
+{
+	"folders": [
+		{
+			"path": "../ai"
+		},
+		{
+			"path": "../diagrams"
+		},
+		{
+			"path": "../examples"
+		},
+		{
+			"path": "../starter"
+		}
+	]
+}
